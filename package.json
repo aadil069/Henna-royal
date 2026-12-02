@@ -1,0 +1,14 @@
+{
+  "name": "henna-royale",
+  "version": "1.0.0",
+  "description": "HENNA ROYALE – premium mehendi business website with booking backend and admin dashboard",
+  "private": true,
+  "main": "server.js",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "create-admin": "node --no-warnings scripts/create-admin.js",
+    "gen-art": "node scripts/gen-art.js",
+    "test": "node --no-warnings --test test/api.test.js"
+  }
+}
